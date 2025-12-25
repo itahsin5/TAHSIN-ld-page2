@@ -1,0 +1,105 @@
+<!-- FULL SCRIPT + SQUARE IMAGE UNDER COUNTDOWN -->
+<div id="countdown-wrapper" style="max-width:420px;margin:18px auto;padding:16px;border-radius:12px;background:#f8f8f8;text-align:center;font-family:sans-serif;">
+
+  <div id="countdown" aria-live="polite" style="font-size:28px;font-weight:700;padding:12px 0;"></div>
+
+  <!-- ⭐ SQUARE IMAGE BOX ⭐ -->
+  <div id="squareImgBox" 
+       style="width:100%;aspect-ratio:1/1;border-radius:6px;overflow:hidden;margin-bottom:12px;display:none;">
+       
+      <img id="belowImage" 
+           src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhclNmjcKpvjzyyC7yv3h9ULKCbr-_tGFeM7StTLJYRBgtJxsyE5tBJ0HqNdvo48zb9e1XgM7BMxu-5TxfrvehkkSA3TnM6uPRzPY_immWRmXkYcUfd69ol8oQL3n6qAjeVvsiu6cS31GXfR4h9fStPVq-4zEvc_6-f6Vi-UqthNOQkJEFbo1Fc_rF0sDQW/s1280/1000027658.jpg"
+           style="width:100%;height:100%;object-fit:cover;" 
+           alt="Image">
+  </div>
+
+  <div id="buttons" style="display:none;margin-top:8px;flex-direction:column;gap:10px;opacity:0;transform:translateY(20px);transition:all .6s ease;">
+    
+    <a id="downloadBtn" class="cf-btn" onclick="window.location.href='https://haginsensiblesupervise.com/c3bsjq5n?key=c149b0b80614ea78271ca8ae58dd0742';">Play</a>
+
+    <a id="watchBtn" class="cf-btn" onclick="window.location.href='https://data527.click/92f1e6c7b35606dbc7d6/efaf881db6/?placementName=default';">Download</a>
+
+    <a id="telegramBtn" class="cf-btn" onclick="window.location.href='https://t.me/deshihhhot';">Join Telegram Now</a>
+  </div>
+
+  <div id="note" style="font-size:12px;color:#666;margin-top:8px;">⏳ অনুগ্রহ করে অপেক্ষা করুন.....</div>
+</div>
+
+
+<style>
+  .cf-btn{
+    display:block;
+    width:100%;
+    padding:12px 18px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:600;
+    box-shadow:0 6px 14px rgba(20,20,20,0.10);
+    border:none;
+    transition:transform .25s ease, box-shadow .25s ease, filter .25s ease;
+    color:#fff;
+    font-size:16px;
+    text-align:center;
+  }
+
+  .cf-btn:hover{
+    transform:translateY(-4px) scale(1.06);
+    filter:brightness(1.15);
+    box-shadow:0 12px 26px rgba(0,0,0,0.22);
+  }
+
+  #watchBtn{
+    background:linear-gradient(180deg,#ff1b6b,#ff5252);
+  }
+
+  #downloadBtn{
+    background:linear-gradient(180deg,#31c759,#2dbd53);
+  }
+
+  #telegramBtn{
+    background:linear-gradient(180deg,#0088cc,#0077b3);
+  }
+</style>
+
+
+<script>
+  let timeLeft = 3;
+  const countdownEl = document.getElementById("countdown");
+  const buttonsEl = document.getElementById("buttons");
+  const squareImgBox = document.getElementById("squareImgBox");
+
+  function updateCountdown(){
+    const minutes = Math.floor(timeLeft / 60);
+    const seconds = timeLeft % 60;
+
+    countdownEl.textContent = 
+      minutes.toString().padStart(2, "0") + ":" + 
+      seconds.toString().padStart(2, "0");
+
+    if(timeLeft <= 0){
+      clearInterval(timer);
+      countdownEl.textContent = "Play Now";
+
+      squareImgBox.style.display = "block"; // ⭐ Show square image
+
+      buttonsEl.style.display = "flex";
+      setTimeout(()=>{
+        buttonsEl.style.opacity = "1";
+        buttonsEl.style.transform = "translateY(0)";
+      }, 100);
+    }
+
+    timeLeft--;
+  }
+
+  window.onload = function(){
+    updateCountdown();
+    timer = setInterval(updateCountdown, 1000);
+  };
+
+  /* BACK BUTTON REDIRECT */
+  history.pushState(null, null, location.href);
+  window.onpopstate = function () {
+    window.location.href = "https://otieu.com/4/9747845";
+  };
+</script>
